@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario Ordinato - Visualizzazione & Stampa</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-archive"></i> Inventario Ordinato per Codice</h1>
+            <p class="subtitle">Visualizzazione e stampa del file JSON ordinato</p>
+            <div class="date-info" id="dateInfo"></div>
+        </header>
+
+        <!-- Statistiche -->
+        <div class="stats-container" id="statsContainer">
+            <div class="loader"></div>
+            <p>Caricamento statistiche...</p>
+        </div>
+
+        <!-- Selettore di categoria -->
+        <div class="category-selector">
+            <button class="cat-btn active" data-category="all">
+                <i class="fas fa-layer-group"></i> Tutte
+            </button>
+            <button class="cat-btn" data-category="anime">
+                <i class="fas fa-roll"></i> Anime
+            </button>
+            <button class="cat-btn" data-category="scatole">
+                <i class="fas fa-box"></i> Scatole
+            </button>
+            <button class="cat-btn" data-category="separatori">
+                <i class="fas fa-columns"></i> Separatori
+            </button>
+            <button class="cat-btn" data-category="pedane">
+                <i class="fas fa-pallet"></i> Pedane
+            </button>
+        </div>
+
+        <!-- Barra di ricerca -->
+        <div class="search-bar">
+            <div class="search-input">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Cerca per codice o nome...">
+            </div>
+            <div class="search-info">
+                <span id="searchCount">0</span> risultati
+            </div>
+        </div>
+
+        <!-- Tabella articoli -->
+        <div class="table-container">
+            <div class="table-scroll">
+                <table id="inventoryTable">
+                    <thead>
+                        <tr>
+                            <th class="sortable" data-sort="codice">
+                                <span>Codice <i class="fas fa-sort"></i></span>
+                            </th>
+                            <th class="sortable" data-sort="nome">
+                                <span>Nome <i class="fas fa-sort"></i></span>
+                            </th>
+                            <th>Dimensioni</th>
+                            <th class="sortable numeric" data-sort="pezzi_bancale">
+                                <span>Pezzi/Pallet <i class="fas fa-sort"></i></span>
+                            </th>
+                            <th class="sortable numeric" data-sort="totale_pezzi">
+                                <span>Totale Pezzi <i class="fas fa-sort"></i></span>
+                            </th>
+                            <th>Categoria</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <!-- I dati verranno caricati qui -->
+                        <tr>
+                            <td colspan="6" class="loading-cell">
+                                <div class="loader"></div>
+                                <p>Caricamento dati...</p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Paginazione -->
+        <div class="pagination" id="pagination">
+            <button class="page-btn" id="prevPage" disabled>
+                <i class="fas fa-chevron-left"></i> Precedente
+            </button>
+            <div class="page-numbers" id="pageNumbers"></div>
+            <button class="page-btn" id="nextPage" disabled>
+                Successivo <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Controlli di stampa -->
+        <div class="print-controls">
+            <button class="btn print-btn" id="printBtn">
+                <i class="fas fa-print"></i> Stampa selezione
+            </button>
+            <button class="btn export-btn" id="exportBtn">
+                <i class="fas fa-file-export"></i> Esporta in CSV
+            </button>
+            <button class="btn refresh-btn" id="refreshBtn">
+                <i class="fas fa-sync-alt"></i> Aggiorna
+            </button>
+        </div>
+
+        <!-- Modal di stampa -->
+        <div class="modal" id="printModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2><i class="fas fa-print"></i> Opzioni di stampa</h2>
+                    <button class="close-modal" id="closeModal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="print-option">
+                        <h3><i class="fas fa-filter"></i> Selezione da stampare</h3>
+                        <div class="option-group">
+                            <label class="radio-option">
+                                <input type="radio" name="printScope" value="current" checked>
+                                <span>Articoli attualmente visualizzati</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="printScope" value="all">
+                                <span>Tutti gli articoli</span>
+                            </label>
+                            <label class="radio-option">
+                                <input type="radio" name="printScope" value="category">
+                                <span>Categoria selezionata</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="print-option">
+                        <h3><i class="fas fa-columns"></i> Colonne da includere</h3>
+                        <div class="option-group columns">
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="printColumns" value="codice" checked>
+                                <span>Codice</span>
+                            </label>
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="printColumns" value="nome" checked>
+                                <span>Nome</span>
+                            </label>
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="printColumns" value="misura" checked>
+                                <span>Dimensioni</span>
+                            </label>
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="printColumns" value="pezzi_bancale" checked>
+                                <span>Pezzi/Pallet</span>
+                            </label>
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="printColumns" value="totale_pezzi">
+                                <span>Totale Pezzi</span>
+                            </label>
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="printColumns" value="category" checked>
+                                <span>Categoria</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="print-option">
+                        <h3><i class="fas fa-cog"></i> Opzioni aggiuntive</h3>
+                        <div class="option-group">
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="printOptions" value="header" checked>
+                                <span>Includi intestazione tabella</span>
+                            </label>
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="printOptions" value="date" checked>
+                                <span>Includi data di stampa</span>
+                            </label>
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="printOptions" value="pageNumbers">
+                                <span>Numeri di pagina</span>
+                            </label>
+                            <label class="checkbox-option">
+                                <input type="checkbox" name="printOptions" value="summary" checked>
+                                <span>Riepilogo statistiche</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn secondary-btn" id="cancelPrint">
+                        Annulla
+                    </button>
+                    <button class="btn primary-btn" id="confirmPrint">
+                        <i class="fas fa-print"></i> Genera stampa
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Inventario ordinato per codice | Totale articoli: <span id="totalCount">0</span></p>
+            <p class="timestamp">Ultimo aggiornamento: <span id="timestamp"></span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

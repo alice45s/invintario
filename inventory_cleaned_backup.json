@@ -1,0 +1,2472 @@
+{
+  "metadata": {
+    "inventory_name": "INVENTARIO MANUALE DEL",
+    "date": "03/12/2025",
+    "total_pages": 11
+  },
+  "anime": [
+    {
+      "codice": "ADB",
+      "nome": "30 x 102 mm - gr. 90",
+      "misura": "30.7 x 50 x 102",
+      "pezzi_bancale": "1120",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKP",
+      "nome": "30 x 127 mm - gr. 115 - 04Stretch",
+      "misura": "30.7 x 50 x 127",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKQ",
+      "nome": "30 x 102 mm - gr. 90 - PVC",
+      "misura": "30.7 x 50 x 102",
+      "pezzi_bancale": "200",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ADA",
+      "nome": "30 x 92 mm - gr. 80",
+      "misura": "30.7 x 50 x 92",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ADC",
+      "nome": "30 x 127 mm - gr. 115",
+      "misura": "30.7 x 50 x 127",
+      "pezzi_bancale": "1000",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ADD",
+      "nome": "30 x 126 mm - gr. 97 - PVC",
+      "misura": "30.7 x 40 x 126",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFC",
+      "nome": "30 x 85 mm - gr. 80",
+      "misura": "30.7 x 50 x 85",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AET",
+      "nome": "30 x 82 mm - gr. 76",
+      "misura": "30.7 x 50 x 82",
+      "pezzi_bancale": "760",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHM",
+      "nome": "37,8 x 140 mm - gr. 75 - W.B.V.",
+      "misura": "37.8 x 48.5 x 140",
+      "pezzi_bancale": "2200",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGW",
+      "nome": "38 x 620 mm - gr. 438 - PVC grigio L",
+      "misura": "38 x 45 x 620",
+      "pezzi_bancale": "700",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALP",
+      "nome": "38 X 255mm - gr. 190 - PVC",
+      "misura": "38 x 45 x 255",
+      "pezzi_bancale": "0",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AII",
+      "nome": "38 x 590 mm - gr. 417 - PVC",
+      "misura": "38 x 45 x 590",
+      "pezzi_bancale": "700",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACI",
+      "nome": "38 x 140 mm - gr. 72",
+      "misura": "38.8 x 49 x 140",
+      "pezzi_bancale": "1750",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACH",
+      "nome": "38 x 102 mm - gr. 52",
+      "misura": "38.8 x 49 x 102",
+      "pezzi_bancale": "2560",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACG",
+      "nome": "38 x 590 mm - gr. 316",
+      "misura": "38.8 x 49 x 590",
+      "pezzi_bancale": "966",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACF",
+      "nome": "38 x 51 mm - gr. 26",
+      "misura": "38.8 x 49 x 51",
+      "pezzi_bancale": "2500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACE",
+      "nome": "38 x 255 mm - gr. 131",
+      "misura": "38.8 x 49 x 255",
+      "pezzi_bancale": "900",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACC",
+      "nome": "38 x 127 mm - gr. 65",
+      "misura": "38.8 x 49 x 127",
+      "pezzi_bancale": "2050",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACB",
+      "nome": "38 x 124 mm - gr. 105 - XP",
+      "misura": "38.8 x 54 x 124",
+      "pezzi_bancale": "2100",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIZ",
+      "nome": "38 x 102 mm - gr. 31 - leggero",
+      "misura": "38.8 x 44 x 102",
+      "pezzi_bancale": "3150",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACA",
+      "nome": "38 x 430 mm - gr. 230",
+      "misura": "38.8 x 49 x 430",
+      "pezzi_bancale": "1449",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIW",
+      "nome": "38 x 102 mm - gr. 52 - 04Stretch",
+      "misura": "38.8 x 49 x 102",
+      "pezzi_bancale": "2560",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKM",
+      "nome": "38 x 255 mm - gr. 131 - 04 Stretch",
+      "misura": "38.8 x 49 x 255",
+      "pezzi_bancale": "900",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIU",
+      "nome": "38 x 590 mm - gr. 316 - 04Stretch",
+      "misura": "38.8 x 49 x 590",
+      "pezzi_bancale": "966",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACL",
+      "nome": "38 x 520 mm - gr. 285",
+      "misura": "38.8 x 49 x 520",
+      "pezzi_bancale": "1449",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACM",
+      "nome": "38 x 72 mm - gr. 36",
+      "misura": "38.8 x 49 x 72",
+      "pezzi_bancale": "2500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHK",
+      "nome": "38 x 205 mm - gr. 185 - XP",
+      "misura": "38.8 x 54 x 205",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHO",
+      "nome": "38 x 205 mm - gr. 105",
+      "misura": "38.8 x 49 x 205",
+      "pezzi_bancale": "2500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGR",
+      "nome": "38 x 130 mm - gr. 118 - XP",
+      "misura": "38.8 x 54 x 130",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGG",
+      "nome": "38 x 140 mm - gr. 42 - leggero",
+      "misura": "38.8 x 44 x 140",
+      "pezzi_bancale": "2320",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGD",
+      "nome": "38 x 121 mm - gr. 107 - XP",
+      "misura": "38.8 x 54 x 121",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACS",
+      "nome": "38 x 152 mm  - gr. 135 - XP",
+      "misura": "38.8 x 54 x 152",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACR",
+      "nome": "38 x 151 mm - gr. 78",
+      "misura": "38.8 x 49 x 151",
+      "pezzi_bancale": "5100",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFP",
+      "nome": "38 x 167 mm - gr. 148 - XP",
+      "misura": "38.8 x 54 x 167",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFL",
+      "nome": "38 x 82 mm - gr. 73 - XP",
+      "misura": "38.8 x 54 x 82",
+      "pezzi_bancale": "2400",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACQ",
+      "nome": "38 x 127 mm - gr. 115 - XP",
+      "misura": "38.8 x 54 x 127",
+      "pezzi_bancale": "600",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACP",
+      "nome": "38 x 590 mm - gr. 210 - SOFT",
+      "misura": "38.8 x 45 x 590",
+      "pezzi_bancale": "1049",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACN",
+      "nome": "38 x 255 mm - gr. 230 - XP",
+      "misura": "38.8 x 54 x 255",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJB",
+      "nome": "38 x 430 mm - gr. 230 - 04Stretch",
+      "misura": "38.8 x 49 x 430",
+      "pezzi_bancale": "1449",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AMK",
+      "nome": "38 x 52 mm - gr. 26",
+      "misura": "38.8 x 49 x 52",
+      "pezzi_bancale": "4050",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKI",
+      "nome": "38 x 76 mm - gr. 39",
+      "misura": "38.8 x 49 x 76",
+      "pezzi_bancale": "2000",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKL",
+      "nome": "38 x 140 mm - gr. 42 - leggero - 04 Stretch",
+      "misura": "38.8 x 44 x 140",
+      "pezzi_bancale": "2320",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKN",
+      "nome": "38 x 415mm - gr. 222",
+      "misura": "38.8 x 49 x 415",
+      "pezzi_bancale": "1449",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALG",
+      "nome": "38 x 132 mm - gr. 120 - XP",
+      "misura": "38.8 x 54 x 132",
+      "pezzi_bancale": "200",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALM",
+      "nome": "38 x 172 mm - gr. 89",
+      "misura": "38.8 x 49 x 172",
+      "pezzi_bancale": "0",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALW",
+      "nome": "38 x 127 mm - gr. 115 - XP - 04 STRETCH",
+      "misura": "38.8 x 54 x 127",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALY",
+      "nome": "38 x 102 mm - gr. 95 - XP 04 STRETCH",
+      "misura": "38.8 x 54 x 102",
+      "pezzi_bancale": "450",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AMG",
+      "nome": "38 x 102 mm - gr. 31 - leggero - 04",
+      "misura": "38.8 x 44 x 102",
+      "pezzi_bancale": "3150",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKH",
+      "nome": "38 x 151 mm - gr. 78 - 04 Stretch",
+      "misura": "38.8 x 49 x 151",
+      "pezzi_bancale": "1700",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJV",
+      "nome": "38 x 172mm - gr. 152 - XP",
+      "misura": "38.8 x 54 x 172",
+      "pezzi_bancale": "200",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJL",
+      "nome": "38 x 520 mm - gr. 285 - 04Stretch",
+      "misura": "38.8 x 49 x 520",
+      "pezzi_bancale": "1449",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACK",
+      "nome": "38 x 102 mm - gr. 95 - XP",
+      "misura": "38.8 x 54 x 102",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJK",
+      "nome": "38 x 127 mm - gr. 38 - leggero",
+      "misura": "38.8 x 44 x 127",
+      "pezzi_bancale": "2610",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKA",
+      "nome": "38 x 167 mm - gr. 86",
+      "misura": "38.8 x 49 x 167",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHB",
+      "nome": "43 x 130 mm - gr. 182",
+      "misura": "43 x 64 x 130",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIQ",
+      "nome": "50 x 410 mm - gr. 300 - per Brangs",
+      "misura": "50 x 59 x 410",
+      "pezzi_bancale": "1216",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AZY",
+      "nome": "Coreless 50 mm",
+      "misura": "50 x 50 x 3000",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFM",
+      "nome": "50 x 280 mm - gr. 162",
+      "misura": "50 x 59 x 280",
+      "pezzi_bancale": "600",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKB",
+      "nome": "50 x 520mm - gr.480 PVC",
+      "misura": "50 x 57 x 520",
+      "pezzi_bancale": "250",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AMD",
+      "nome": "50 x 520 mm - gr.300 - VERDE",
+      "misura": "50.2 x 59 x 520",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHD",
+      "nome": "50 x 470 mm - gr. 435 - PVC grigio L",
+      "misura": "50.2 x 59 x 470",
+      "pezzi_bancale": "700",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIL",
+      "nome": "50 x 470 mm - gr. 270 - 04 Stretch",
+      "misura": "50.2 x 59 x 470",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AMI",
+      "nome": "50 x 530 mm - gr. 340 - spec. SG",
+      "misura": "50.2 x 59 x 530",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AMJ",
+      "nome": "50 x 480 mm - gr. 280 - spec. SG",
+      "misura": "50.2 x 59 x 477",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGC",
+      "nome": "50 x 365 mm - gr. 270",
+      "misura": "50.2 x 61 x 365",
+      "pezzi_bancale": "450",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFW",
+      "nome": "50 x 127 mm - gr. 94",
+      "misura": "50.2 x 61 x 127",
+      "pezzi_bancale": "1250",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFU",
+      "nome": "50 x 182 mm - gr. 135",
+      "misura": "50.2 x 61 x 182",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AMN",
+      "nome": "50 x 127 mm - gr.118 - XP",
+      "misura": "50.2 x 64 x 127",
+      "pezzi_bancale": "1430",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFG",
+      "nome": "50 x 420 mm - gr. 160 - SOFT",
+      "misura": "50.2 x 56 x 420",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABE",
+      "nome": "50 x 470 mm - gr. 450",
+      "misura": "50.2 x 64 x 470",
+      "pezzi_bancale": "1216",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJO",
+      "nome": "50 x 205 mm - gr. 152 - XP",
+      "misura": "50.2 x 61 x 205",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKC",
+      "nome": "50 x 52mm - gr. 38 - 04Stretch",
+      "misura": "50.2 x 64 x 52",
+      "pezzi_bancale": "3400",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIK",
+      "nome": "50 x 520 mm - gr. 300 - 04 Stretch",
+      "misura": "50.2 x 59 x 520",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKE",
+      "nome": "50 x 255 mm - gr. 191 - 04Stretch",
+      "misura": "50.2 x 61 x 255",
+      "pezzi_bancale": "550",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJZ",
+      "nome": "50 x 520 mm - gr. 190",
+      "misura": "50.2 x 56 x 520",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKK",
+      "nome": "50 x 302 mm - gr. 211 - 04 Stretch",
+      "misura": "50.2 x 61 x 302",
+      "pezzi_bancale": "350",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALU",
+      "nome": "50 x 520 mm - gr. 700",
+      "misura": "50.2 x 67 x 520",
+      "pezzi_bancale": "1024",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKO",
+      "nome": "50 x 470 mm - gr. 180 - VERDE SOFT",
+      "misura": "50.2 x 56 x 470",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKS",
+      "nome": "50 x 102 mm - gr. 95 - XP - 04Stretch",
+      "misura": "50.2 x 64 x 102",
+      "pezzi_bancale": "1680",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKY",
+      "nome": "50 x 302 mm - gr. 280 - PVC",
+      "misura": "50.2 x 57 x 302",
+      "pezzi_bancale": "760",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHV",
+      "nome": "50 x 235 mm - gr. 136",
+      "misura": "50.2 x 59 x 235",
+      "pezzi_bancale": "520",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIN",
+      "nome": "50 x 470 mm - gr. 270 - VERDE",
+      "misura": "50.2 x 59 x 470",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALQ",
+      "nome": "50 x 520 mm - gr. 500 - 04Stretch",
+      "misura": "50.2 x 64 x 520",
+      "pezzi_bancale": "1216",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHS",
+      "nome": "50 x 360 mm - gr. 210",
+      "misura": "50.2 x 59 x 360",
+      "pezzi_bancale": "1300",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALV",
+      "nome": "50 x 52 mm - gr. 38",
+      "misura": "50.2 x 61 x 52",
+      "pezzi_bancale": "3400",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJT",
+      "nome": "50 x 430mm - gr. 240 - 04Stretch",
+      "misura": "50.2 x 59 x 430",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGH",
+      "nome": "50 x 450 mm - gr. 172 - SOFT",
+      "misura": "50.2 x 56 x 450",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABF",
+      "nome": "50 x 520 mm - gr. 500",
+      "misura": "50.2 x 64 x 520",
+      "pezzi_bancale": "1216",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABR",
+      "nome": "50 x 470 mm - gr. 540",
+      "misura": "50.2 x 68 x 470",
+      "pezzi_bancale": "1024",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABS",
+      "nome": "50 x 255 mm - gr. 191",
+      "misura": "50.2 x 61 x 255",
+      "pezzi_bancale": "550",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABT",
+      "nome": "50 x 310 mm - gr. 297",
+      "misura": "50.2 x 64 x 310",
+      "pezzi_bancale": "400",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABU",
+      "nome": "50 x 470 mm - gr. 180 - SOFT",
+      "misura": "50.2 x 56 x 470",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABH",
+      "nome": "50 x 205 mm - gr. 152",
+      "misura": "50.2 x 61 x 205",
+      "pezzi_bancale": "2300",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABA",
+      "nome": "50 x 520 mm - gr. 300",
+      "misura": "50.2 x 59 x 520",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABD",
+      "nome": "50 x 470 mm - gr. 360",
+      "misura": "50.2 x 62 x 470",
+      "pezzi_bancale": "1216",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABC",
+      "nome": "50 x 470 mm - gr. 270",
+      "misura": "50.2 x 59 x 470",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABB",
+      "nome": "50 x 430 mm - gr. 240",
+      "misura": "50.2 x 59 x 430",
+      "pezzi_bancale": "1280",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABV",
+      "nome": "50 x 102 mm - gr. 95 - XP",
+      "misura": "50.2 x 64 x 102",
+      "pezzi_bancale": "1430",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ACJ",
+      "nome": "50 x 152 mm - gr. 112",
+      "misura": "50.2 x 56 x 152",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AES",
+      "nome": "50 x 51mm - gr. 38",
+      "misura": "50.2 x 61 x 51",
+      "pezzi_bancale": "3400",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABQ",
+      "nome": "50 x 520 mm - gr. 400",
+      "misura": "50.2 x 61 x 520",
+      "pezzi_bancale": "1216",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABI",
+      "nome": "50 x 302 mm - gr. 211",
+      "misura": "50.2 x 61 x 302",
+      "pezzi_bancale": "1560",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEW",
+      "nome": "50 x 620 mm - gr. 360",
+      "misura": "50.2 x 59 x 620",
+      "pezzi_bancale": "960",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEU",
+      "nome": "50 x 82 mm - gr. 60",
+      "misura": "50.8 x 64 x 82",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALS",
+      "nome": "50 x 420 mm - gr. 390 - 04Stretch",
+      "misura": "50.8 x 64 x 420",
+      "pezzi_bancale": "1216",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIC",
+      "nome": "50 x 250 mm -  gr. 240",
+      "misura": "50.8 x 64 x 250",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIG",
+      "nome": "50 x 470 mm - gr. 440 - VERDE per",
+      "misura": "50.8 x 64 x 470",
+      "pezzi_bancale": "1216",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIH",
+      "nome": "50 x 420 mm - gr. 390 - VERDE per",
+      "misura": "50.8 x 64 x 420",
+      "pezzi_bancale": "1216",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGZ",
+      "nome": "50 x 255 mm - gr. 245 - XP",
+      "misura": "50.8 x 64 x 255",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIX",
+      "nome": "50 x 152 mm - gr. 146 - XP",
+      "misura": "50.8 x 61 x 152",
+      "pezzi_bancale": "800",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABN",
+      "nome": "50 x 470 mm - gr. 440 - PRE MET",
+      "misura": "50.8 x 64 x 470",
+      "pezzi_bancale": "1216",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABM",
+      "nome": "50 x 420 mm - gr. 390 - PRE MET",
+      "misura": "50.8 x 64 x 420",
+      "pezzi_bancale": "1216",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AZX",
+      "nome": "Coreless 60 mm",
+      "misura": "60 x 60 x 3000",
+      "pezzi_bancale": "0",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AZZ",
+      "nome": "Coreless 70 mm",
+      "misura": "70 x 70 x 1000",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AMP",
+      "nome": "76,5 x 335 mm - gr. 470 - PVC",
+      "misura": "76.5 x 89 x 335",
+      "pezzi_bancale": "232",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHW",
+      "nome": "76 x 127 mm - gr. 670 - PVC",
+      "misura": "77 x 100 x 127",
+      "pezzi_bancale": "1000",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAR",
+      "nome": "76 x 127 mm - gr. 423 - EC - RIGA ROSSA",
+      "misura": "77.3 x 105.5 x 127",
+      "pezzi_bancale": "430",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAS",
+      "nome": "76 x 355 mm - kg. 1,183 - EC",
+      "misura": "77.3 x 105.5 x 355",
+      "pezzi_bancale": "700",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKG",
+      "nome": "76 x 505 mm - kg. 1,684 - 04 Stretch",
+      "misura": "77.3 x 105.5 x 505",
+      "pezzi_bancale": "476",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAY",
+      "nome": "76 x 285 mm - gr. 950 - EC",
+      "misura": "77.3 x 105.5 x 285",
+      "pezzi_bancale": "833",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAX",
+      "nome": "76 x 440 mm - kg. 1,465 - EC",
+      "misura": "77.3 x 105.5 x 440",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAQ",
+      "nome": "76 x 203 mm - gr. 675 - EC",
+      "misura": "77.3 x 105.5 x 203",
+      "pezzi_bancale": "1290",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKJ",
+      "nome": "76 x 203 mm - gr. 675 - 04 Stretch",
+      "misura": "77.3 x 105.5 x 203",
+      "pezzi_bancale": "1190",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKF",
+      "nome": "76 x 480 mm - gr. 460 - XP- RIGA NERA",
+      "misura": "77.3 x 86 x 480",
+      "pezzi_bancale": "668",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJS",
+      "nome": "76 x 1770 mm - kg. 5.90 (anima 760 + 760 +",
+      "misura": "77.3 x 105.5 x 1770",
+      "pezzi_bancale": "137",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AA7",
+      "nome": "76 x 610 mm - kg. 2,03 (anima 305 + 305",
+      "misura": "77.3 x 105.5 x 610",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJQ",
+      "nome": "76 x 1260 mm - kg. 4,20 - 04Stretch",
+      "misura": "77.3 x 105.5 x 1260",
+      "pezzi_bancale": "137",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJU",
+      "nome": "76 x 513 mm - kg. 1,7- EC",
+      "misura": "77.3 x 105.5 x 513",
+      "pezzi_bancale": "476",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJX",
+      "nome": "76 x 72mm - gr. 240",
+      "misura": "77.3 x 105.5 x 72",
+      "pezzi_bancale": "2340",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJP",
+      "nome": "76 x 162 mm - gr. 540",
+      "misura": "77.3 x 105 x 162",
+      "pezzi_bancale": "1050",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJN",
+      "nome": "76 x 460 mm - kg. 1,530 - Verde",
+      "misura": "77.3 x 105.5 x 460",
+      "pezzi_bancale": "595",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJM",
+      "nome": "76 x 255 mm - gr. 850 - 04Stretch",
+      "misura": "77.3 x 105.5 x 255",
+      "pezzi_bancale": "1070",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJR",
+      "nome": "76 x 477 mm - kg. 1,59",
+      "misura": "77.3 x 105.5 x 477",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAP",
+      "nome": "76 x 255 mm - gr. 850 - EC",
+      "misura": "77.3 x 105.5 x 255",
+      "pezzi_bancale": "1071",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALI",
+      "nome": "76 x 530 mm - kg. 1,767 - EC",
+      "misura": "77.3 x 105.5 x 530",
+      "pezzi_bancale": "476",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AA9",
+      "nome": "76 x 920 mm - kg. 3,06 (anima 460 + 460",
+      "misura": "77.3 x 105.5 x 920",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AMB",
+      "nome": "76 x 510 mm - kg. 1,30 - RIGA VERDE-",
+      "misura": "77.3 x 100 x 510",
+      "pezzi_bancale": "504",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AMA",
+      "nome": "76 x 510 mm - kg. 1,05 - specifica SK",
+      "misura": "77.3 x 95.5 x 510",
+      "pezzi_bancale": "568",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAA",
+      "nome": "76 x 510 mm - kg. 1,70 - EC",
+      "misura": "77.3 x 105.5 x 510",
+      "pezzi_bancale": "476",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALX",
+      "nome": "76 x 1120 mm - kg. 3,72  - EC (anima intera)",
+      "misura": "77.3 x 105.5 x 1120",
+      "pezzi_bancale": "137",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAB",
+      "nome": "76 x 510 mm - kg. 1,50 - EC - RIGA GIALLA",
+      "misura": "77.3 x 103 x 510",
+      "pezzi_bancale": "476",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAC",
+      "nome": "76 x 510 mm - kg. 1,05",
+      "misura": "77.3 x 95.5 x 510",
+      "pezzi_bancale": "568",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AME",
+      "nome": "76 x 255 mm - gr. 525 (tagliare 1 anima da",
+      "misura": "77.3 x 96 x 255",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AMF",
+      "nome": "76 x 460 mm - kg. 1,53 - 04 STRETCH",
+      "misura": "77.3 x 105.5 x 460",
+      "pezzi_bancale": "595",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AA8",
+      "nome": "76 x 816 mm - kg. 2,72 (anima 408 + 408",
+      "misura": "77.3 x 105.5 x 816",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AA2",
+      "nome": "76 x 560 mm - kg. 1,865 (anima 305 + 255",
+      "misura": "77.3 x 105.5 x 560",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AMO",
+      "nome": "76 x 124 mm - gr. 385 - specifica S/R",
+      "misura": "77.3 x 104 x 124",
+      "pezzi_bancale": "430",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AA3",
+      "nome": "76 x 663 mm - kg. 2,21 (anima 408 + 255",
+      "misura": "77.3 x 105.5 x 663",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AMM",
+      "nome": "76 x 52 mm - gr. 71 (diametro est. 90)",
+      "misura": "77.3 x 90 x 52",
+      "pezzi_bancale": "0",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AML",
+      "nome": "76 x 52mm - gr. 173",
+      "misura": "77.3 x 105 x 52",
+      "pezzi_bancale": "1000",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AA4",
+      "nome": "76 x 713 mm - kg. 2,375 (anima 305 + 408",
+      "misura": "77.3 x 105.5 x 713",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AA5",
+      "nome": "76 x 765 mm - kg. 2,55 (anima 510 + 255",
+      "misura": "77.3 x 105.5 x 765",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AMH",
+      "nome": "76 x 52 mm - gr.47",
+      "misura": "77.3 x 86 x 52",
+      "pezzi_bancale": "1600",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAD",
+      "nome": "76 x 480 mm - kg. 1,60 - EC",
+      "misura": "77.3 x 105.5 x 480",
+      "pezzi_bancale": "476",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALT",
+      "nome": "76 x 92 mm - gr. 176",
+      "misura": "77.3 x 95 x 92",
+      "pezzi_bancale": "740",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALR",
+      "nome": "76 x 710 mm - kg. 2,366 ( anima intera) -",
+      "misura": "77.3 x 105.5 x 710",
+      "pezzi_bancale": "357",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALA",
+      "nome": "76 x 2040 mm - kg. 6,88 -04 Stretch- anima",
+      "misura": "77.3 x 105.5 x 2040",
+      "pezzi_bancale": "137",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKZ",
+      "nome": "76 x 167mm – gr. 556 - PVC",
+      "misura": "77.3 x 92 x 167",
+      "pezzi_bancale": "604",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAN",
+      "nome": "76 x 305 mm - kg. 1,016 - EC",
+      "misura": "77.3 x 105.5 x 305",
+      "pezzi_bancale": "833",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKX",
+      "nome": "76 x 51 mm - gr. 70 (diametro 90)",
+      "misura": "77.3 x 90 x 51",
+      "pezzi_bancale": "1380",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKV",
+      "nome": "76 x 455 mm - gr. 400 - ROBUSTO SOFT",
+      "misura": "77.3 x 86 x 455",
+      "pezzi_bancale": "835",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKU",
+      "nome": "76 x 102 mm - gr. 330 - 04Stretch",
+      "misura": "77.3 x 105.5 x 102",
+      "pezzi_bancale": "550",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKT",
+      "nome": "76 x 1010 mm - kg. 3,36 - 04Stretch (anima",
+      "misura": "77.3 x 105.5 x 1010",
+      "pezzi_bancale": "137",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAO",
+      "nome": "76 x 290 mm - gr. 965",
+      "misura": "77.3 x 105.5 x 290",
+      "pezzi_bancale": "952",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALB",
+      "nome": "76 x 760 mm - kg. 2,533 - 04 Stretch- anima",
+      "misura": "77.3 x 105.5 x 760",
+      "pezzi_bancale": "357",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALC",
+      "nome": "76 x 1510 mm - kg. 5,032 - 04Stretch - anima",
+      "misura": "77.3 x 105.5 x 1510",
+      "pezzi_bancale": "137",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALD",
+      "nome": "76 x 1550 mm - kg. 5.165",
+      "misura": "77.3 x 105.5 x 1550",
+      "pezzi_bancale": "0",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAE",
+      "nome": "76 x 510 mm - kg. 1,30 - RIGA VERDE",
+      "misura": "77.3 x 100 x 510",
+      "pezzi_bancale": "504",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAF",
+      "nome": "76 x 470 mm - kg. 1,843",
+      "misura": "77.3 x 110 x 470",
+      "pezzi_bancale": "420",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALO",
+      "nome": "76 x 505 mm - gr.1000 (kg. 1)",
+      "misura": "77.3 x 95.5 x 505",
+      "pezzi_bancale": "595",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALN",
+      "nome": "76 x 127 mm - gr. 423 - 04 Stretch",
+      "misura": "77.3 x 105.5 x 127",
+      "pezzi_bancale": "430",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAI",
+      "nome": "76 x 408 mm - kg. 1,36 - EC",
+      "misura": "77.3 x 105.5 x 408",
+      "pezzi_bancale": "595",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALH",
+      "nome": "76 x 430 mm - kg. 1,434",
+      "misura": "77.3 x 105.5 x 430",
+      "pezzi_bancale": "476",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAL",
+      "nome": "76 x 460 mm - kg. 1,53 - EC",
+      "misura": "77.3 x 105.5 x 460",
+      "pezzi_bancale": "595",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ALE",
+      "nome": "76 x 610 mm - kg. 2,033 - 04Stretch (anima",
+      "misura": "77.3 x 105.5 x 610",
+      "pezzi_bancale": "327",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AKR",
+      "nome": "zzz FUORI USO 04/25 - 76 x 51 mm - gr. 46",
+      "misura": "77.3 x 86 x 51",
+      "pezzi_bancale": "1600",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFA",
+      "nome": "76 x 1428 mm - kg. 4,76 (anima 510 + 510 +",
+      "misura": "77.3 x 105.5 x 1428",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGL",
+      "nome": "76 x 167 mm - gr. 556",
+      "misura": "77.3 x 105.5 x 167",
+      "pezzi_bancale": "350",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGM",
+      "nome": "76 x 520 mm - gr. 500 - 4MF",
+      "misura": "77.3 x 86 x 520",
+      "pezzi_bancale": "700",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGO",
+      "nome": "76 x 510 mm - kg. 1,05 - NEUTRI per M + B",
+      "misura": "77.3 x 95.5 x 510",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGP",
+      "nome": "76 x 130 mm - gr. 433",
+      "misura": "77.3 x 105.5 x 130",
+      "pezzi_bancale": "1290",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEJ",
+      "nome": "76 x 1010 mm - kg. 3,36 (anima intera)",
+      "misura": "77.3 x 105.5 x 1010",
+      "pezzi_bancale": "137",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGV",
+      "nome": "76 x 550 mm - kg. 1,833 - tubo nuovo PRE",
+      "misura": "77.3 x 105.5 x 550",
+      "pezzi_bancale": "476",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGY",
+      "nome": "76 x 505 mm - kg. 1,684 per film 495 mm",
+      "misura": "77.3 x 105.5 x 505",
+      "pezzi_bancale": "476",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHA",
+      "nome": "76 x 245 mm - gr. 816",
+      "misura": "77.3 x 105.5 x 245",
+      "pezzi_bancale": "1071",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEH",
+      "nome": "76 x 515 mm - gr. 840",
+      "misura": "77.3 x 92 x 515",
+      "pezzi_bancale": "568",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEG",
+      "nome": "76 x 165 mm - gr. 550",
+      "misura": "77.3 x 105 x 165",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHF",
+      "nome": "76 x 1595 mm - kg. 5,315 (anima 510 + 510 +",
+      "misura": "77.3 x 105.5 x 1595",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEF",
+      "nome": "76 x 150 mm - gr. 500",
+      "misura": "77.3 x 105 x 150",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AGI",
+      "nome": "76 x 760 mm - kg. 2,533 anima intera",
+      "misura": "77.3 x 105.5 x 760",
+      "pezzi_bancale": "357",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEK",
+      "nome": "76 x 450 mm - kg. 1,50",
+      "misura": "77.3 x 105.5 x 450",
+      "pezzi_bancale": "595",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEM",
+      "nome": "76 x 865 mm - kg. 2,90 (anima 510 + 355",
+      "misura": "77.3 x 105.5 x 865",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFB",
+      "nome": "76 x 280 mm - gr. 933",
+      "misura": "77.3 x 105.5 x 280",
+      "pezzi_bancale": "1071",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEZ",
+      "nome": "76 x 250 mm - gr. 830 - film 245",
+      "misura": "77.3 x 105.5 x 250",
+      "pezzi_bancale": "1071",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFD",
+      "nome": "76 x 338 mm - kg. 1,13",
+      "misura": "77.3 x 105.5 x 338",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFE",
+      "nome": "76 x 275 mm - gr. 915",
+      "misura": "77.3 x 105.5 x 275",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFF",
+      "nome": "76 x 253 mm - gr. 845 - da tagliare",
+      "misura": "77.3 x 105.5 x 253",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEY",
+      "nome": "76 x 510 mm - kg. 2,00",
+      "misura": "77.3 x 110 x 510",
+      "pezzi_bancale": "420",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFK",
+      "nome": "76 x 1510 mm - kg. 5,032 - anima intera",
+      "misura": "77.3 x 105.5 x 1510",
+      "pezzi_bancale": "137",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFS",
+      "nome": "76 x 380 mm - kg. 1,266 - da tagliare",
+      "misura": "77.3 x 105.5 x 380",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFT",
+      "nome": "76 x 365 mm - kg. 1,20",
+      "misura": "77.3 x 105.5 x 365",
+      "pezzi_bancale": "500",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AER",
+      "nome": "76 x 300 mm - kg. 1,00",
+      "misura": "77.3 x 105.5 x 300",
+      "pezzi_bancale": "833",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AFY",
+      "nome": "76 x 500 mm - kg. 1,667 - PRE MET",
+      "misura": "77.3 x 110 x 500",
+      "pezzi_bancale": "476",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEP",
+      "nome": "76 x 170 mm - gr. 565 - EC",
+      "misura": "77.3 x 105.5 x 170",
+      "pezzi_bancale": "1694",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHI",
+      "nome": "76 x 595 mm - kg. 1,98 (anima 305 mm + 290",
+      "misura": "77.3 x 105.5 x 595",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEE",
+      "nome": "76 x 480 mm - gr. 780",
+      "misura": "77.3 x 92 x 480",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "ABY",
+      "nome": "76 x 510 mm - kg. 1,05 - STAMPA B + H",
+      "misura": "77.3 x 95.5 x 510",
+      "pezzi_bancale": "568",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIM",
+      "nome": "76 x 510 mm - kg. 1,30 - 04Stretch",
+      "misura": "77.3 x 100 x 510",
+      "pezzi_bancale": "504",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIO",
+      "nome": "76 x 153 mm - gr. 250",
+      "misura": "77.3 x 92 x 153",
+      "pezzi_bancale": "560",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIP",
+      "nome": "76 x 480 mm - gr. 460 - 04 Stretch",
+      "misura": "77.3 x 86 x 480",
+      "pezzi_bancale": "835",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIR",
+      "nome": "76 x 182 mm - gr. 607",
+      "misura": "77.3 x 105.5 x 182",
+      "pezzi_bancale": "300",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIS",
+      "nome": "76 x 610 mm - kg. 2,033 - anima intera",
+      "misura": "77.3 x 105.5 x 610",
+      "pezzi_bancale": "357",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIT",
+      "nome": "76 x 82 mm - gr. 168",
+      "misura": "77.3 x 95.5 x 82",
+      "pezzi_bancale": "830",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIY",
+      "nome": "76 x 1280 mm - kg. 4,266 anima intera",
+      "misura": "77.3 x 105.5 x 1280",
+      "pezzi_bancale": "137",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJA",
+      "nome": "76 x 1490 mm - kg. 4,965",
+      "misura": "77.3 x 105.5 x 1490",
+      "pezzi_bancale": "137",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJF",
+      "nome": "76 x 390 mm - kg. 1,30",
+      "misura": "77.3 x 105.5 x 390",
+      "pezzi_bancale": "714",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJG",
+      "nome": "76 x 240 mm - gr. 800",
+      "misura": "77.3 x 105.5 x 240",
+      "pezzi_bancale": "900",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJH",
+      "nome": "76 x 1260 mm - kg. 4,20 anima intera",
+      "misura": "77.3 x 105.5 x 1260",
+      "pezzi_bancale": "137",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AJI",
+      "nome": "76 x 1020 mm - kg. 3,40 anima intera",
+      "misura": "77.3 x 105.5 x 1020",
+      "pezzi_bancale": "137",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIJ",
+      "nome": "76 x 510 mm - kg. 1,70 - 04 Stretch",
+      "misura": "77.3 x 105.5 x 510",
+      "pezzi_bancale": "476",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIF",
+      "nome": "76 x 460 mm - gr. 950",
+      "misura": "77.3 x 95.5 x 460",
+      "pezzi_bancale": "710",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIE",
+      "nome": "76 x 515 mm - gr. 498 - 4MF",
+      "misura": "77.3 x 86 x 515",
+      "pezzi_bancale": "668",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHT",
+      "nome": "76 x 235 mm - gr. 780",
+      "misura": "77.3 x 105.5 x 235",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEA",
+      "nome": "76 x 51 mm - gr. 170",
+      "misura": "77.3 x 105 x 51",
+      "pezzi_bancale": "1000",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHP",
+      "nome": "76 x 590 mm - kg. 1,965 anima intera",
+      "misura": "77.3 x 105.5 x 590",
+      "pezzi_bancale": "966",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEB",
+      "nome": "76 x 76 mm - gr. 253",
+      "misura": "77.3 x 105 x 76",
+      "pezzi_bancale": "1460",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AED",
+      "nome": "76 x 102 mm - gr. 330",
+      "misura": "77.3 x 105 x 102",
+      "pezzi_bancale": "550",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHU",
+      "nome": "76 x 1595 mm - kg. 5,315 anima intera",
+      "misura": "77.3 x 105.5 x 1595",
+      "pezzi_bancale": "137",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AA1",
+      "nome": "76 x 2040 mm - kg. 6,88 (4 anime da 510 mm",
+      "misura": "77.3 x 105.5 x 2040",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHX",
+      "nome": "76 x 260 mm - gr. 867",
+      "misura": "77.3 x 105.5 x 260",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AHY",
+      "nome": "76 x 256 mm - gr. 851",
+      "misura": "77.3 x 105.5 x 256",
+      "pezzi_bancale": "1071",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AID",
+      "nome": "76 x 465 mm - kg. 1,55",
+      "misura": "77.3 x 105.5 x 465",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AIA",
+      "nome": "76 x 250 mm - gr. 240 - 4MF per Brangs PRE",
+      "misura": "77.3 x 86 x 250",
+      "pezzi_bancale": "1503",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEO",
+      "nome": "76 x 1325 mm - kg. 4,415 (anima 510 + 510 +",
+      "misura": "77.6 x 105.5 x 1325",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AAW",
+      "nome": "76 x 490 mm - kg. 1,633 - EC",
+      "misura": "77.6 x 105.5 x 490",
+      "pezzi_bancale": "357",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "AEI",
+      "nome": "76 x 125 mm - gr. 416 - EC",
+      "misura": "77.6 x 105 x 125",
+      "pezzi_bancale": "430",
+      "totale_pezzi": null
+    }
+  ],
+  "scatole": [
+    {
+      "codice": "S8",
+      "nome": "h. 450 media (H=477)",
+      "misura": "477 x 325 x 215",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S10",
+      "nome": "h. 500 piccola COEMAN (H527)",
+      "misura": "527 x 298 x 198",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S11",
+      "nome": "h. 500 media COEMAN (H527)",
+      "misura": "527 x 325 x 215",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S12",
+      "nome": "h. 500 grande COEMAN (H527)",
+      "misura": "527 x 345 x 230",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S17",
+      "nome": "VIKKING mini",
+      "misura": "500 x 105 x 200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S18",
+      "nome": "450 piccola  COEMAN (H477)",
+      "misura": "477 x 298 x 198",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S19",
+      "nome": "h. 450 media COEMAN (H477)",
+      "misura": "477 x 325 x 215",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S20",
+      "nome": "h. 450 grande COEMAN (H477)",
+      "misura": "477 x 345 x 230",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S21",
+      "nome": "105",
+      "misura": "105 x 200 x 300",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S22",
+      "nome": "248 marrone",
+      "misura": "248 x 260 x 260",
+      "pezzi_bancale": "960",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S23",
+      "nome": "420x165",
+      "misura": "420 x 165 x 335",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S24",
+      "nome": "420",
+      "misura": "420 x 220 x 335",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S25",
+      "nome": "425 grande",
+      "misura": "425 x 230 x 340",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S26",
+      "nome": "435 piccola",
+      "misura": "435 x 198 x 298",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S27",
+      "nome": "435 media",
+      "misura": "435 x 220 x 335",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S28",
+      "nome": "435 grande",
+      "misura": "435 x 340 x 230",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S29",
+      "nome": "435 xl",
+      "misura": "435 x 250 x 380",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S32",
+      "nome": "h. 450 grande (H=477)",
+      "misura": "477 x 230 x 345",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S33",
+      "nome": "WBV 220 (8/430/600)",
+      "misura": "488 x 230 x 340",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S35",
+      "nome": "WBV 210 (8/430/300)",
+      "misura": "477 x 215 x 325",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S36",
+      "nome": "WBV 230 (10/430/300)",
+      "misura": "477 x 215 x 325",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S37",
+      "nome": "WBV 200 (7/430/600)",
+      "misura": "488 x 230 x 340",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S39",
+      "nome": "WBV 240 (10/430/600)",
+      "misura": "488 x 250 x 380",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S40",
+      "nome": "488 xl",
+      "misura": "488 x 250 x 380",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S44",
+      "nome": "595 piccola",
+      "misura": "595 x 198 x 298",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S45",
+      "nome": "595 media",
+      "misura": "595 x 215 x 325",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S46",
+      "nome": "595 grande",
+      "misura": "595 x 230 x 340",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S47",
+      "nome": "CL/8/600",
+      "misura": "435 x 325 x 325",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S48",
+      "nome": "MAXI82",
+      "misura": "600 x 1200 x 800",
+      "pezzi_bancale": "80",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S49",
+      "nome": "h. 450 extrapiccola (H=477)",
+      "misura": "477 x 291 x 194",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S50",
+      "nome": "h. 500 media B&H",
+      "misura": "527 x 325 x 215",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S57",
+      "nome": "h. 500 piccola PACK-SYNERGY",
+      "misura": "527 x 298 x 198",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S58",
+      "nome": "h. 500 media PACK-SYNERGY",
+      "misura": "527 x 325 x 215",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S59",
+      "nome": "h. 500 grande PACK-SYNERGY",
+      "misura": "527 x 345 x 230",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S61",
+      "nome": "320x165",
+      "misura": "320 x 165 x 335",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S63",
+      "nome": "592 tratteggiato",
+      "misura": "592 x 250 x 250",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S64",
+      "nome": "435 extrapiccola",
+      "misura": "435 x 288 x 192",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S65",
+      "nome": "595 extrapiccola",
+      "misura": "595 x 288 x 192",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S66",
+      "nome": "400",
+      "misura": "400 x 285 x 320",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S68",
+      "nome": "h. 627 xp",
+      "misura": "627 x 270 x 180",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S69",
+      "nome": "h. 450 media RAJA FR ( H = 477)",
+      "misura": "477 x 325 x 215",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S70",
+      "nome": "h. 450 grande RAJA FR (H = 477)",
+      "misura": "477 x 345 x 230",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S71",
+      "nome": "425 media",
+      "misura": "425 x 215 x 325",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S72",
+      "nome": "400(S66) c/dispenser BLU",
+      "misura": "400 x 285 x 320",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S73",
+      "nome": "420x165 ( S23) +SP38",
+      "misura": "420 x 165 x 335",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S74",
+      "nome": "320x165 ( S61 )  + disp. SP 38",
+      "misura": "320 x 165 x 335",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S75",
+      "nome": "Sc. Camp. Ec. 250",
+      "misura": "530 x 250 x 250",
+      "pezzi_bancale": "180",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S76",
+      "nome": "Sc. Camp. Ec 200",
+      "misura": "524 x 190 x 190",
+      "pezzi_bancale": "180",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S77",
+      "nome": "Sc. Bobina campione 4MF",
+      "misura": "550 x 150 x 150",
+      "pezzi_bancale": "180",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S78",
+      "nome": "420 ( S24 )+ disp SP38",
+      "misura": "420 x 220 x 335",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S79",
+      "nome": "h. 530 grande Eurocast",
+      "misura": "530 x 345 x 230",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S80",
+      "nome": "h. 530 Grande 4MF",
+      "misura": "530 x 345 x 230",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S81",
+      "nome": "h. 530 Media",
+      "misura": "530 x 325 x 215",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S82",
+      "nome": "h. 530 Piccola",
+      "misura": "530 x 298 x 198",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S83",
+      "nome": "h. 530 piccola COEMAN",
+      "misura": "530 x 298 x 198",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S84",
+      "nome": "h. 530 Media COEMAN",
+      "misura": "530 x 325 x 215",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S85",
+      "nome": "h. 530 Grande COEMAN",
+      "misura": "530 x 345 x 230",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S86",
+      "nome": "400x230",
+      "misura": "400 x 290 x 230",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S87",
+      "nome": "400x280",
+      "misura": "400 x 290 x 230",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S88",
+      "nome": "435XL(S29) + 1 disp SP38",
+      "misura": "435 x 250 x 380",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S89",
+      "nome": "530 media ( S81) + 1 disp 38 BLU",
+      "misura": "530 x 325 x 215",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S92",
+      "nome": "h.410",
+      "misura": "410 x 375 x 235",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S93",
+      "nome": "435M scatola + dispenser SP38 DUO (SIAT)",
+      "misura": "530 x 325 x 215",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S94",
+      "nome": "h. 435 media(S27)+ 1 disp. SP38 DUO",
+      "misura": "435 x 325 x 215",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S95",
+      "nome": "435 media (S27) con SP38 DUO",
+      "misura": "435 x 220 x 335",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S96",
+      "nome": "530 XP",
+      "misura": "530 x 288 x 192",
+      "pezzi_bancale": "240",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S97",
+      "nome": "h. 450 XP COEMAN",
+      "misura": "477 x 291 x 194",
+      "pezzi_bancale": "480",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "S98",
+      "nome": "400(S66) c/dispenser NERO",
+      "misura": "400 x 285 x 320",
+      "pezzi_bancale": "null",
+      "totale_pezzi": null
+    }
+  ],
+  "separatori": [
+    {
+      "codice": "F5",
+      "nome": "Foglio 80 x 120",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "400",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "F6",
+      "nome": "Foglio 100 x 120",
+      "misura": "1000 x 1200",
+      "pezzi_bancale": "400",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "F7",
+      "nome": "Foglio 110 x 130",
+      "misura": "1100 x 1300",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "F8",
+      "nome": "Foglio 130 x 150",
+      "misura": "1300 x 1500",
+      "pezzi_bancale": "400",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "F9",
+      "nome": "Nessuno",
+      "misura": "1 x 1",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "F10",
+      "nome": "Foglio 130 x 150 DOPPIO",
+      "misura": "1300 x 1500",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "F11",
+      "nome": "foglio 100 x 120 DOPPIO",
+      "misura": "1000 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "F12",
+      "nome": "2 fogli 80 x 120",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "F13",
+      "nome": "4 fogli 100x120",
+      "misura": "100 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "F14",
+      "nome": "ROTOLO CANETE' 1000 X 250 h.",
+      "misura": "250 x 1000",
+      "pezzi_bancale": "16",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "F15",
+      "nome": "ROTOLO CANETE' 1000 X 1000 h.",
+      "misura": "1000 x 1000",
+      "pezzi_bancale": "8",
+      "totale_pezzi": null
+    }
+  ],
+  "pedane": [
+    {
+      "codice": "P1",
+      "nome": "80x120 ( Eur Bianco)",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P2",
+      "nome": "Europallet",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P4",
+      "nome": "110x130",
+      "misura": "1100 x 1300",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P5",
+      "nome": "100x120 APERTO",
+      "misura": "1000 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P6",
+      "nome": "104x114 FUMIGATI PER VIA MARE",
+      "misura": "1040 x 1140",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P7",
+      "nome": "80x120 IN PVC",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P8",
+      "nome": "sans paletta - SFUSI",
+      "misura": "1 x 1",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P9",
+      "nome": "Europallet (P2) doppio",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P10",
+      "nome": "100x120 APERTO (P5) doppio",
+      "misura": "1000 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P12",
+      "nome": "80 x 120 in PVC - H1",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P13",
+      "nome": "110x130 (P4) doppio",
+      "misura": "1100 x 1300",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P14",
+      "nome": "Euro Borrmann (P1) doppio",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P15",
+      "nome": "120x180 x brangs",
+      "misura": "1800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P16",
+      "nome": "100 x 100",
+      "misura": "1000 x 1000",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P17",
+      "nome": "80 x 120 EPAL Bianco",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P18",
+      "nome": "80 x 120 Epal scuro",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P19",
+      "nome": "110x100",
+      "misura": "1100 x 1000",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P20",
+      "nome": "Euro(P1) + 2 disp. Cor50 GRIGIO",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P21",
+      "nome": "Euro(P2) + 1 dispenser Cor70Nero",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P22",
+      "nome": "110x130(P4) con 6 culle",
+      "misura": "1100 x 1300",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P23",
+      "nome": "Euro (P2) + 2 disp Cor 50 VERDE",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P24",
+      "nome": "100x120 Aperto ISPM (fumigato)",
+      "misura": "1000 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P25",
+      "nome": "110x130 Aperto ISPM (fumigato)",
+      "misura": "1100 x 1300",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P26",
+      "nome": "Europallet  x2 ISPM (fumigati)",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P27",
+      "nome": "Europallets ISPM (fumigato)",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P28",
+      "nome": "80x120 e 1/2 interfalda legno",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P29",
+      "nome": "200x120",
+      "misura": "2000 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P30",
+      "nome": "80x120 (P2) + disp Cor70 Grigio",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P31",
+      "nome": "140x120x150 fumigato",
+      "misura": "1400 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P32",
+      "nome": "160x120",
+      "misura": "1600 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P33",
+      "nome": "120 x 130 (x BULTEAU)",
+      "misura": "1200 x 1300",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P34",
+      "nome": "120X190",
+      "misura": "1200 x 1900",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P35",
+      "nome": "210x120 ISPM",
+      "misura": "2100 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P36",
+      "nome": "50x120 per 20' via mare",
+      "misura": "500 x 1200",
+      "pezzi_bancale": "0",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P38",
+      "nome": "Doppio Euro P2+1 disp core gr.",
+      "misura": "800 x 1200",
+      "pezzi_bancale": "1",
+      "totale_pezzi": null
+    },
+    {
+      "codice": "P40",
+      "nome": "Bancale Euro 80 x 160",
+      "misura": "800 x 1600",
+      "pezzi_bancale": "0",
+      "totale_pezzi": null
+    }
+  ]
+}
